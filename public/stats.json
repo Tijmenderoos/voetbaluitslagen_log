@@ -1,0 +1,56 @@
+{
+  "topScorers": [
+    {
+      "name": "Ayase Ueda",
+      "club": "Feyenoord",
+      "goals": 20
+    },
+    {
+      "name": "Luuk de Jong",
+      "club": "PSV",
+      "goals": 14
+    },
+    {
+      "name": "Johan Bakayoko",
+      "club": "PSV",
+      "goals": 13
+    },
+    {
+      "name": "Sam Lammers",
+      "club": "Twente",
+      "goals": 11
+    },
+    {
+      "name": "Ricky van Wolfswinkel",
+      "club": "Twente",
+      "goals": 10
+    }
+  ],
+  "topAssists": [
+    {
+      "name": "Joey Veerman",
+      "club": "PSV",
+      "assists": 13
+    },
+    {
+      "name": "Calvin Stengs",
+      "club": "Feyenoord",
+      "assists": 9
+    },
+    {
+      "name": "Ismael Saibari",
+      "club": "PSV",
+      "assists": 8
+    },
+    {
+      "name": "Daan Rots",
+      "club": "Twente",
+      "assists": 7
+    },
+    {
+      "name": "Steven Berghuis",
+      "club": "Ajax",
+      "assists": 6
+    }
+  ]
+}
